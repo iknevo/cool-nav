@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>COOL NAV</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <nav class="nav">
+        <a class="active" href="#">Projects</a>
+        <a href="#">Gallery</a>
+        <a href="#">Studio</a>
+        <a href="#">Profile</a>
+      </nav>
+    </div>
+    <div class="indicator active"></div>
+    <div class="indicator hover"></div>
+
+    <script>
+      const links = document.querySelectorAll("nav a");
+      links.forEach((link) =>
+        link.addEventListener("click", () => {
+          links.forEach((l) => {
+            l.classList.remove("active");
+            link.classList.add("active");
+          });
+        })
+      );
+    </script>
+  </body>
+</html>
